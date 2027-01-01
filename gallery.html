@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farah | Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>فرح | Farah</h1>
+        <p>Digital Designer & Web Developer</p>
+
+        <nav>
+            <a href="index.html">الرئيسية | Home</a>
+            <a href="services.html">خدماتي | Services</a>
+            <a href="gallery.html">أعمالي | Gallery</a>
+            <a href="contact.html">تواصل معي | Contact</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-btn">
+            🌙 الوضع الليلي
+        </button>
+    </header>
+
+    <main>
+        <h2>معرض أعمالي | My Gallery</h2>
+
+        <p>مجموعة من النماذج والأفكار التصميمية الملهمة.</p>
+        <p class="hint">اضغط على أي صورة لعرضها بحجم أكبر.</p>
+
+        <section class="gallery">
+
+            <div class="card">
+                <img src="images/work1.jpg"
+                     alt="Web Design"
+                     class="gallery-img"
+                     tabindex="0"
+                     role="button">
+
+                <h3>تصميم المواقع | Web Design</h3>
+                <p>نموذج لتصميم موقع إلكتروني عصري.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/work2.webp"
+                     alt="Graphic Design"
+                     class="gallery-img"
+                     tabindex="0"
+                     role="button">
+
+                <h3>التصميم الجرافيكي | Graphic Design</h3>
+                <p>نموذج لتصميم الهوية البصرية.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/work3.jpg"
+                     alt="Digital Design"
+                     class="gallery-img"
+                     tabindex="0"
+                     role="button">
+
+                <h3>التصميم الرقمي | Digital Design</h3>
+                <p>نموذج لتصميم محتوى وسائل التواصل.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <div id="imageModal" class="modal" role="dialog" aria-label="عرض الصورة">
+        <button id="closeModal" class="close-modal" aria-label="إغلاق">
+            &times;
+        </button>
+
+        <img id="modalImage" alt="الصورة المكبرة">
+    </div>
+
+    <footer>
+        <p>© Farah 2026 | جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
